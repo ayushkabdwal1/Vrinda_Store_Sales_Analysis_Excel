@@ -269,3 +269,7 @@ Ayush Kabdwal
 Aspiring Data Analyst | Excel | SQL | Power BI | Python
 
 Open to Data Analyst and Business Intelligence opportunities.
+<img width="1662" height="897" alt="image" src="https://github.com/user-attachments/assets/657a87f8-cca1-45fa-ab2b-35b6e76f9f35" />
+
+
+
